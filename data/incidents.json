@@ -1,13 +1,30 @@
 {
   "summary": {
-    "generated_at": "2026-12-14T23:53:28.934894+00:00",
-    "incident_count": 272,
+    "generated_at": "2026-12-15T17:36:43.393052+00:00",
+    "incident_count": 273,
     "suspected_fatalities": 33,
     "construction_related_count": 62,
-    "official_source_count": 59,
-    "verified_count": 60
+    "official_source_count": 60,
+    "verified_count": 61
   },
   "incidents": [
+    {
+      "id": "a65a87d422ad",
+      "title": "I-79 Pot hole Bridge",
+      "url": "https://www.wv511.org/TravelConditions/TravelDelay.aspx",
+      "source": "wv511.org",
+      "published_at": "2026-12-15T07:34:30+00:00",
+      "summary": "Pot hole Bridge on I-79N at Mile Marker 146.0.",
+      "location_text": "Monongalia County",
+      "lat": 39.6525,
+      "lon": -80.0041,
+      "construction_related": false,
+      "suspected_fatalities": 0,
+      "source_type": "official_wv511",
+      "verification_status": "official",
+      "verified_fatalities": null,
+      "notes": ""
+    },
     {
       "id": "91c740743d10",
       "title": "I-79 Vehicle Fire",
