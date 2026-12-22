@@ -1,13 +1,47 @@
 {
   "summary": {
-    "generated_at": "2026-12-22T04:51:20.755311+00:00",
-    "incident_count": 274,
+    "generated_at": "2026-12-22T13:11:33.667345+00:00",
+    "incident_count": 276,
     "suspected_fatalities": 33,
-    "construction_related_count": 62,
-    "official_source_count": 60,
-    "verified_count": 61
+    "construction_related_count": 64,
+    "official_source_count": 62,
+    "verified_count": 63
   },
   "incidents": [
+    {
+      "id": "9bbb1b4cf770",
+      "title": "I-79 Bridge Work",
+      "url": "https://www.wv511.org/TravelConditions/TravelDelay.aspx",
+      "source": "wv511.org",
+      "published_at": "2026-12-22T07:44:38+00:00",
+      "summary": "Bridge Work on I-79S at Mile Marker 112.1.",
+      "location_text": "Harrison County",
+      "lat": 39.3032,
+      "lon": -80.3781,
+      "construction_related": true,
+      "suspected_fatalities": 0,
+      "source_type": "official_wv511",
+      "verification_status": "official",
+      "verified_fatalities": null,
+      "notes": ""
+    },
+    {
+      "id": "280d11cd23c7",
+      "title": "I-79 Bridge Work",
+      "url": "https://www.wv511.org/TravelConditions/TravelDelay.aspx",
+      "source": "wv511.org",
+      "published_at": "2026-12-22T07:43:05+00:00",
+      "summary": "Bridge Work on I-79N at Mile Marker 112.0.",
+      "location_text": "Harrison County",
+      "lat": 39.3032,
+      "lon": -80.3781,
+      "construction_related": true,
+      "suspected_fatalities": 0,
+      "source_type": "official_wv511",
+      "verification_status": "official",
+      "verified_fatalities": null,
+      "notes": ""
+    },
     {
       "id": "4ba81bbb7d7c",
       "title": "1 transported after 6-vehicle collision in Lewis County",
